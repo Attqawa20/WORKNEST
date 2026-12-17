@@ -1,25 +1,20 @@
-# Figma Screenshots and Visual Assets
+# WORKNEST Visual References
 
-The WORKNEST Figma source file is the authoritative source for visual designs:
+The visual evidence for this project is maintained in the original Figma file. The full pages are available there, so this repository does not require large screenshot uploads.
 
-[Open WORKNEST in Figma](https://www.figma.com/design/OFBbhgv9awLglWVtZvPpnf/WORKNEST)
+[Open the complete WORKNEST Figma file](https://www.figma.com/design/OFBbhgv9awLglWVtZvPpnf/WORKNEST)
 
-Recommended visual exports for this repository:
-- Brand identity and logo
-- UX research and journey maps
-- Public website wireframes
-- Admin dashboard wireframes
-- Website desktop, tablet and mobile screens
-- Admin dashboard desktop, tablet and mobile screens
-- Design system and component states
-- Final case-study overview
+## Browse the design pages
 
-Place exported, approved PNG or JPG files into the relevant folders:
-- `Brand-Identity/`
-- `Research/`
-- `Wireframes/`
-- `Website/`
-- `Admin-Dashboard/`
-- `Responsive/`
+- [Brand Identity](https://www.figma.com/design/OFBbhgv9awLglWVtZvPpnf/WORKNEST?node-id=0-1)
+- [Responsive Design](https://www.figma.com/design/OFBbhgv9awLglWVtZvPpnf/WORKNEST?node-id=24-5)
+- [Design System](https://www.figma.com/design/OFBbhgv9awLglWVtZvPpnf/WORKNEST?node-id=5-2)
+- [UX Research](https://www.figma.com/design/OFBbhgv9awLglWVtZvPpnf/WORKNEST?node-id=16-61)
+- [Wireframes](https://www.figma.com/design/OFBbhgv9awLglWVtZvPpnf/WORKNEST?node-id=19-41)
+- [Website Design](https://www.figma.com/design/OFBbhgv9awLglWVtZvPpnf/WORKNEST?node-id=21-61)
+- [Admin Dashboard](https://www.figma.com/design/OFBbhgv9awLglWVtZvPpnf/WORKNEST?node-id=20-63)
+- [WORKNEST Case Study](https://www.figma.com/design/OFBbhgv9awLglWVtZvPpnf/WORKNEST?node-id=362-5)
 
-Use descriptive filenames and export images directly from the matching Figma frames. Avoid temporary Figma asset URLs in permanent documentation.
+## Optional local exports
+
+If static images are needed for an offline portfolio or a future presentation, export selected frames from Figma as PNG or JPG and add them to this folder. Prefer a few representative, compressed screenshots over exporting every full page.
